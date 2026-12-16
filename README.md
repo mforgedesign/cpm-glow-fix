@@ -1,5 +1,7 @@
 # CPM Glow Fix · Community
 
+[Historical builds · Histórico de versões](HISTORY.md)
+
 Rendering fix for glowing Customizable Player Models parts with shaders.
 
 Mantém o brilho do modelo CPM com shaders.
